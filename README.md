@@ -17,7 +17,7 @@ pip install -r requirements.txt          # PyTorch >= 2.3 with CUDA
 |---|---|---|
 | BreaKHis v1 | Spanhol et al., 2016 | any folder tree containing `SOB_*.png` |
 | BACH (ICIAR 2018) | Aresta et al., 2019 | `<root>/**/{Normal,Benign,InSitu,Invasive}/*.tif` |
-| HistoPoC | Mahmood et al., Diagnostics 2024; public release on Kaggle (`tahirlee/histopoc-histopathology-dataset`) | `<root>/{Train,Test}/[Train|Test/]<class>/*` |
+| HistoPoC | Mahmood et al., Diagnostics 2024; public release on Kaggle (`tahirlee/histopoc-histopathology-dataset`) | `<root>/{Train,Test}/<class>/*` (an extra nested `Train/` or `Test/` level is also accepted) |
 
 Edit the paths at the top of `run_all.sh` / `run_all.ps1`.
 
