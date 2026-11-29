@@ -48,7 +48,7 @@ bash run_all.sh analyze      # all tables -> results/tables/*.csv and *.md
 
 Each run writes `results/<group>/<run>/` with `spec.json`, `log.txt` (one line per epoch), `best.pt`, `test_preds.csv`, `metrics.json` and `done.json`. If a step is interrupted, run the same command again: finished runs are skipped, and continual-learning runs resume from their last completed stage.
 
-The folder `tables/` contains the result tables reported in the revised manuscript (copy of `results/tables/`).
+The result tables reported in the revised manuscript (`*.csv` and `*.md`, a copy of `results/tables/`) are in the top level of this repository.
 
 Useful options for `run`: `--gpus 0,1,2,3`, `--per_gpu 2`, `--only task=eight,mag=40`, `--limit N`, `--cfg '{"max_epochs":1}'`.
 
