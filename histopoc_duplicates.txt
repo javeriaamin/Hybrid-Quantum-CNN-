@@ -1,0 +1,6 @@
+files 5666
+dup groups 403
+extra copies 403
+groups spanning train+test 220
+groups with different class labels 294
+examples [['Test\\Test\\Chorionic_villi\\397.jpg', 'Train\\Train\\Chorionic_villi\\821.jpg'], ['Test\\Test\\Chorionic_villi\\398.jpg', 'Train\\Train\\Chorionic_villi\\822.jpg'], ['Test\\Test\\Chorionic_villi\\400.jpg', 'Train\\Train\\Chorionic_villi\\824.jpg'], ['Test\\Test\\Chorionic_villi\\401.jpg', 'Train\\Train\\Chorionic_villi\\825.jpg'], ['Test\\Test\\Chorionic_villi\\402.jpg', 'Train\\Train\\Chorionic_villi\\826.jpg']]

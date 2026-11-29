@@ -1,0 +1,9 @@
+family,config,val_ACC
+joint|quantum,joint|quantum|m200|T4.0|lr1.0|lkd1.0,68.13674102557066
+derpp|quantum,derpp|quantum|m200|T4.0|lr1.0|lkd1.0|der0.3/0.5,66.19389330694695
+erkd|quantum,erkd|quantum|m400|T4.0|lr1.0|lkd1.0,66.15579825635947
+er|quantum,er|quantum|m400|T4.0|lr1.0|lkd1.0,65.91412829645232
+erkd|classical,erkd|classical|m200|T4.0|lr1.0|lkd1.0,65.90666091088528
+lwf|quantum,lwf|quantum|m200|T4.0|lr1.0|lkd1.0,64.90533421492913
+ewc|quantum,ewc|quantum|m200|T4.0|lr1.0|lkd1.0|ewc1000.0,62.43137278752744
+ft|quantum,ft|quantum|m200|T4.0|lr1.0|lkd1.0,58.42870078829437

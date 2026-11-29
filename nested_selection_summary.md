@@ -1,0 +1,6 @@
+| model                        | task   |   acc_fixed_final |   acc_first_round |   acc_nested |   bal_fixed_final |   bal_first_round |   bal_nested |   frac_ft34_selected |
+|:-----------------------------|:-------|------------------:|------------------:|-------------:|------------------:|------------------:|-------------:|---------------------:|
+| resnet18+classical+KD        | binary |             86.07 |             86.44 |        86.7  |             84.51 |             84.61 |        84.8  |                 0.6  |
+| resnet18+classical+KD        | eight  |             46.84 |             46.89 |        46.93 |             33.79 |             34.57 |        35.46 |                 0.2  |
+| resnet18+quantum-8q-L2-ry+KD | binary |             86.29 |             87.46 |        87.15 |             84.35 |             85.25 |        85.15 |                 0.65 |
+| resnet18+quantum-8q-L2-ry+KD | eight  |             47.47 |             46.41 |        48.1  |             34.32 |             37.34 |        37.72 |                 0.45 |
